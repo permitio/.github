@@ -17,7 +17,7 @@ We allow you to implement a secure, flexible, authorization layer within minutes
 Let's be friends! 
 ------------------
 
-Got questions? Our [Slack Community](https://www.permit.io/slack) is an awesome place for you to find answers to any issue you might have, and a great place to talk authorization with fellow devs.
+Got questions? Our [Slack Community](https://io.permit.io/gh-to-slack) is an awesome place for you to find answers to any issue you might have, and a great place to talk authorization with fellow devs.
 
 Build and contribute - 
 -----------------------
