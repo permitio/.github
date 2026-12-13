@@ -88,4 +88,4 @@ More available in [permitio/examples](https://github.com/permitio/examples)
 
 ### Policy as Code
 
-[Galactic Health Corporation Policy](https://io.permit.io/gh-ghc-policy) | [OPAL](https://io.permit.io/gh-opal-policy) | [TinyToDo](https://io.permit.io/gh-cedar-opal) - OPAL + Cedar agent demo
+[Galactic Health Corporation Policy](https://io.permit.io/gh-ghc-policy) | [OPAL](https://io.permit.io/gh-opal-policy) | [TinyToDo](https://github.com/permitio/examples/tree/main/opal-cedar-tinytodo) - OPAL + Cedar agent demo
