@@ -17,30 +17,30 @@ We allow you to implement a secure, flexible, authorization layer within minutes
 Let's be friends! 
 ------------------
 
-Got questions? Our [Slack Community](https://io.permit.io/gh-to-slack) is an awesome place for you to find answers to any issue you might have, and a great place to talk authorization with fellow devs.
+Got questions? Our [Slack Community](https://www.permit.io/slack) is an awesome place for you to find answers to any issue you might have, and a great place to talk authorization with fellow devs.
 
 Build and contribute - 
 -----------------------
 
 Be sure to check out our open-source projects:
 
-### <img src="https://github.com/permitio/.github/assets/4082578/3d425ec4-56f3-4e84-9fca-1f16650302f1" width="24" />  [OPAL: Open Policy Administration Layer](https://io.permit.io/gh-opal)
+### <img src="https://github.com/permitio/.github/assets/4082578/3d425ec4-56f3-4e84-9fca-1f16650302f1" width="24" />  [OPAL: Open Policy Administration Layer](https://github.com/permitio/opal)
 
 OPAL is an administration layer for Policy Engines detecting changes to both policy and policy data in real-time and pushing live updates to your agents.
 
-### <img src="https://github.com/permitio/.github/assets/4082578/3d425ec4-56f3-4e84-9fca-1f16650302f1" width="24" />  [OPToggles](https://io.permit.io/gh-opptoggel)
+### <img src="https://github.com/permitio/.github/assets/4082578/3d425ec4-56f3-4e84-9fca-1f16650302f1" width="24" />  [OPToggles](https://github.com/permitio/OPToggles)
 
 Easily sync open-policy rules to your feature toggles
 
-### <img src="https://github.com/permitio/.github/assets/4082578/3d425ec4-56f3-4e84-9fca-1f16650302f1" width="24" />  [Cedar Agent](https://io.permit.io/gh-cedar-agent)
+### <img src="https://github.com/permitio/.github/assets/4082578/3d425ec4-56f3-4e84-9fca-1f16650302f1" width="24" />  [Cedar Agent](https://github.com/permitio/cedar-agent)
 
 The easiest way to deploy and run AWS' Cedar - a language for defining permissions as policies.
 
-### <img src="https://github.com/permitio/.github/assets/4082578/3d425ec4-56f3-4e84-9fca-1f16650302f1" width="24" />  [Permit CLI](https://io.permit.io/permit-cli-github)
+### <img src="https://github.com/permitio/.github/assets/4082578/3d425ec4-56f3-4e84-9fca-1f16650302f1" width="24" />  [Permit CLI](https://github.com/permitio/permit-cli)
 
 One CLI to Role them all. A unfied command-line tool to interact and manage Permit, OPA, CedarAgent, openFGA, and more ...
 
-### <img src="https://github.com/permitio/.github/assets/4082578/3d425ec4-56f3-4e84-9fca-1f16650302f1" width="24" />  [FastAPI Websocket RPC](https://io.permit.io/gh-fastapi-rpc)
+### <img src="https://github.com/permitio/.github/assets/4082578/3d425ec4-56f3-4e84-9fca-1f16650302f1" width="24" />  [FastAPI Websocket RPC](https://github.com/permitio/fastapi_websocket_rpc)
 
 A fast and durable bidirectional JSON RPC channel over Websockets. The easiest way to create a live async channel between two nodes via Python (or other clients).
 
@@ -85,4 +85,4 @@ More available in [permitio/examples](https://github.com/permitio/examples)
 
 ### Policy as Code
 
-[Galactic Health Corporation Policy](https://io.permit.io/gh-ghc-policy) | [OPAL](https://io.permit.io/gh-opal-policy) | [TinyToDo](https://io.permit.io/gh-cedar-opal) - OPAL + Cedar agent demo
+[Galactic Health Corporation Policy](https://github.com/permitio/ghc-demo-policy) | [OPAL](https://github.com/permitio/opal-example-policy-repo) | [TinyToDo](https://github.com/permitio/tinytodo) - OPAL + Cedar agent demo
