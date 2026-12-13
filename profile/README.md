@@ -71,15 +71,17 @@ Examples and demos
 
 ### End-to-end applications
 
--   [Next.js demo to-do application](https://io.permit.io/gh-todo-starter)
+-   [Next.js demo to-do application](https://github.com/permitio/examples/tree/main/next-todo-auth0)
 
--   [Node.js demo to-do application](https://io.permit.io/gh-todo-node)
+-   [Node.js demo to-do application](https://github.com/permitio/examples/tree/main/multitenant-todos)
 
--   [Galactic Health Corporation - A Healthcare demo app with RBAC, ABAC and ReBAC](https://io.permit.io/gh-ghc)
+-   [Galactic Health Corporation - A Healthcare demo app with RBAC, ABAC and ReBAC](https://github.com/permitio/examples/tree/main/galactic-health-corporation)
 
 ### Framework examples
 
-[FastAPI](https://io.permit.io/gh-fastapi) | [React](https://io.permit.io/gh-react) | [Angular](https://io.permit.io/gh-angular)
+[FastAPI](https://github.com/permitio/examples/tree/main/fastapi-middleware) | [React](https://github.com/permitio/examples/tree/main/react-rbac)
+
+More available in [permitio/examples](https://github.com/permitio/examples)
 
 ### Policy as Code
 
