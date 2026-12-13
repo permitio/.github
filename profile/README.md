@@ -57,14 +57,17 @@ The PDP exposes a [OpenAPI spec](https://docs.permit.io/api/pdp-api-reference) a
 Our SDKs 
 ---------
 
-[![python](https://github.com/permitio/.github/assets/4082578/fd4dc4ba-589a-4c8d-80ef-b3c5ff67739f)](https://docs.permit.io/category/python?utm_source=github&utm_medium=referral&utm_campaign=home-python)
-[![go](https://github.com/permitio/.github/assets/4082578/695c3a65-d953-4562-afdc-dcdf8b7d97f0)](https://docs.permit.io/category/golang?utm_source=github&utm_medium=referral&utm_campaign=home-golang)
-[![js](https://github.com/permitio/.github/assets/4082578/78d92697-6bf9-4fcf-87ee-3f17eac5a89b)](https://docs.permit.io/category/nodejs?utm_source=github&utm_medium=referral&utm_campaign=home-nodejs)
-[![java](https://github.com/permitio/.github/assets/4082578/430aa201-f6d1-416d-8ba5-d582017aa971)](https://docs.permit.io/category/java?utm_source=github&utm_medium=referral&utm_campaign=home-java)
-[![net](https://github.com/permitio/.github/assets/4082578/dfdb3803-0edc-4a16-92bd-a8bfe65ba85c)](https://docs.permit.io/category/dotnet?utm_source=github&utm_medium=referral&utm_campaign=home-dotnet)
-[![ruby](https://github.com/permitio/.github/assets/4082578/2c999e81-2d12-4fd5-8df1-f69c05c04088)](https://docs.permit.io/category/ruby?utm_source=github&utm_medium=referral&utm_campaign=home-ruby)
+<p>
+  <a href="https://docs.permit.io/category/python?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=home-python"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/sdk/python-dark.svg"><img src="assets/sdk/python-light.svg" alt="Python SDK" width="116" height="104"></picture></a>
+  <a href="https://docs.permit.io/category/nodejs?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=home-nodejs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/sdk/nodejs-dark.svg"><img src="assets/sdk/nodejs-light.svg" alt="Node.js SDK" width="116" height="104"></picture></a>
+  <a href="https://docs.permit.io/category/golang?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=home-golang"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/sdk/go-dark.svg"><img src="assets/sdk/go-light.svg" alt="Go SDK" width="116" height="104"></picture></a>
+  <a href="https://docs.permit.io/category/java?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=home-java"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/sdk/java-dark.svg"><img src="assets/sdk/java-light.svg" alt="Java SDK" width="116" height="104"></picture></a>
+  <a href="https://docs.permit.io/category/dotnet?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=home-dotnet"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/sdk/dotnet-dark.svg"><img src="assets/sdk/dotnet-light.svg" alt=".NET SDK" width="116" height="104"></picture></a>
+  <a href="https://docs.permit.io/category/ruby?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=home-ruby"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/sdk/ruby-dark.svg"><img src="assets/sdk/ruby-light.svg" alt="Ruby SDK" width="116" height="104"></picture></a>
+  <a href="https://registry.terraform.io/providers/permitio/permit-io/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/sdk/terraform-dark.svg"><img src="assets/sdk/terraform-light.svg" alt="Terraform provider" width="116" height="104"></picture></a>
+</p>
 
-More available [here](https://docs.permit.io/category/supported-sdks?utm_source=github&utm_medium=referral&utm_campaign=home-sdks)
+Also available: [PHP](https://docs.permit.io/sdk/php/quickstart-php/?utm_source=github&utm_medium=referral&utm_campaign=home-php) · [Kotlin](https://docs.permit.io/sdk/kotlin/quickstart-kotlin/?utm_source=github&utm_medium=referral&utm_campaign=home-kotlin) · [Erlang](https://docs.permit.io/sdk/erlang/quickstart-erlang/?utm_source=github&utm_medium=referral&utm_campaign=home-erlang) · [C++](https://docs.permit.io/sdk/cpp/quickstart-cpp/?utm_source=github&utm_medium=referral&utm_campaign=home-cpp) API clients, and the [frontend SDK](https://docs.permit.io/integrations/feature-flagging/casl/?utm_source=github&utm_medium=referral&utm_campaign=home-fe-sdk). See [all SDKs](https://docs.permit.io/category/supported-sdks?utm_source=github&utm_medium=referral&utm_campaign=home-sdks).
 
 Examples and demos
 ------------------
