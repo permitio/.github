@@ -69,6 +69,15 @@ Our SDKs 
 
 Also available: [PHP](https://docs.permit.io/sdk/php/quickstart-php/?utm_source=github&utm_medium=referral&utm_campaign=home-php) · [Kotlin](https://docs.permit.io/sdk/kotlin/quickstart-kotlin/?utm_source=github&utm_medium=referral&utm_campaign=home-kotlin) · [Erlang](https://docs.permit.io/sdk/erlang/quickstart-erlang/?utm_source=github&utm_medium=referral&utm_campaign=home-erlang) · [C++](https://docs.permit.io/sdk/cpp/quickstart-cpp/?utm_source=github&utm_medium=referral&utm_campaign=home-cpp) API clients, and the [frontend SDK](https://docs.permit.io/integrations/feature-flagging/casl/?utm_source=github&utm_medium=referral&utm_campaign=home-fe-sdk). See [all SDKs](https://docs.permit.io/category/supported-sdks?utm_source=github&utm_medium=referral&utm_campaign=home-sdks).
 
+Integrations
+------------
+
+Packages that add Permit.io authorization to frameworks and platforms:
+
+[FastMCP](https://github.com/permitio/integrations/tree/main/permit-fastmcp) | [LangChain](https://github.com/permitio/integrations/tree/main/langchain-permit) | [Langflow](https://github.com/permitio/integrations/tree/main/permit-langflow) | [n8n](https://github.com/permitio/integrations/tree/main/n8n-nodes-permitio) | [Prisma](https://github.com/permitio/integrations/tree/main/permit-prisma) | [Strapi](https://github.com/permitio/integrations/tree/main/permit-strapi)
+
+The code of all of them is in [permitio/integrations](https://github.com/permitio/integrations)
+
 Examples and demos
 ------------------
 
