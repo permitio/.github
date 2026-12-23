@@ -28,10 +28,6 @@ Be sure to check out our open-source projects:
 
 OPAL is an administration layer for Policy Engines detecting changes to both policy and policy data in real-time and pushing live updates to your agents.
 
-### <img src="https://github.com/permitio/.github/assets/4082578/3d425ec4-56f3-4e84-9fca-1f16650302f1" width="24" />  [OPToggles](https://io.permit.io/gh-opptoggel)
-
-Easily sync open-policy rules to your feature toggles
-
 ### <img src="https://github.com/permitio/.github/assets/4082578/3d425ec4-56f3-4e84-9fca-1f16650302f1" width="24" />  [Cedar Agent](https://io.permit.io/gh-cedar-agent)
 
 The easiest way to deploy and run AWS' Cedar - a language for defining permissions as policies.
