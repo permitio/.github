@@ -13,6 +13,10 @@ The tiles and icons of the org profile (`profile/README.md`):
 Each icon has a light and a dark file; the README switches between them with `<picture>` and
 `prefers-color-scheme`.
 
+The README uses full `https://raw.githubusercontent.com/permitio/.github/main/…` addresses for them.
+GitHub turns relative paths into full addresses only on its website: apps that read the README
+through the API, such as GitHub Mobile, get the relative path.
+
 The tiles use GitHub's colors: card `#f6f8fa` / `#151b23`, border `#d1d9e0` / `#3d444d`, logo and
 label `#1f2328` / `#f0f6fc` (light / dark). Permit.io's own links and projects have a gradient
 from `#ef6c1a` to `#a63fd1` in light mode and from `#ffb171` to `#df90ec` in dark mode.
